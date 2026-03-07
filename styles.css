@@ -9,7 +9,7 @@ html {
 }
 
 h1{
-    font-family: "Playfair Display", serif;
+    font-family: playfair display, serif;
     width: 100%;
     color: #F5275B;
     background-color: #FFD6CC;
@@ -19,7 +19,7 @@ h1{
 }
 
 h2 {
-    font-family: "Playfair Display", serif;
+    font-family: playfair display, serif;
     color: black;
     background-color: #F7C6C7;
     padding: 10px;
@@ -29,7 +29,7 @@ h2 {
 } 
 
 body {
-    font-family: "Dancing Script", cursive;
+    font-family: montserrat, sans-serif;
     padding: 0;
     background-color: #FFF4EC;
     margin: auto;
@@ -86,19 +86,19 @@ h2::before {
 }
 
 h1::after {
-  content: " 🦋";
+    content: " 🦋";
 }
 
 nav > a {
-  display: inline-block;
-  margin: 10px;
-  text-align: center;
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
 }
 
 footer > p {
-  text-align: center;
-  padding: 20px;
-  margin-top: 30px;
-  font-size: 0.9rem;
-  border-top: 2px solid #f7c6c7;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    border-top: 2px solid #f7c6c7;
 }
