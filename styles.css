@@ -51,6 +51,7 @@ img {
     display: block;
     float: right;
     transition: transform 0.3s;
+    z-index: -1;
 }
 
 summary {
