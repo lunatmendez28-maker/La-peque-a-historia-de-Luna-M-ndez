@@ -45,7 +45,7 @@ ul {
 img {
     border-radius: 0 10px 10px 0;
     border: 1.5px solid rgb(8, 255, 173);
-    height: 5%;
+    width: 300px;
     margin: 20px;
     position: relative;
     right: 0;
